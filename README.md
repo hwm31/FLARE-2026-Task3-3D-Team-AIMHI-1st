@@ -1,10 +1,23 @@
 # FLARE 2026 Task 3 (3D CT) — Team AIMHI
 
+**🏆 1st place, FLARE 2026 Task 3 (3D CT), MICCAI 2026 — Outstanding Winner Award**
+
+<p align="center">
+  <img src="docs/images/award_certificate.png" width="720" alt="FLARE 2026 Outstanding Winner Award certificate, given to Inhwa Son, Seonghyeon Ahn and Kwang-Hyun Uhm">
+</p>
+
+Paper: *Aligning a 3D CT Vision-Language Model with Task Structure: Prompt Fusion, Chain-Aware Calibration,
+and Coverage-Complete Reporting* (Inhwa Son, Seonghyeon Ahn, Kwang-Hyun Uhm)
+
 Code for our submission to the FLARE 2026 3D CT track: region-wise report generation and two visual
 question answering tasks (global and local) from the same CT volume.
 
 One frozen DCFormer vision encoder and one frozen Llama-3.2-3B backbone serve all three tasks. Each task
 adds its own LoRA adapter and projector; the volume is encoded once per case and the features are shared.
+
+<p align="center">
+  <img src="docs/images/architecture.png" width="900" alt="Architecture: a frozen DCFormer vision encoder and a frozen Llama-3.2-3B, with trainable global, local and report adapters, each with its own prompt">
+</p>
 
 **Results on the 681 validation cases**, with the official Med3DVLM baseline re-measured under the same
 preprocessing and scoring:
@@ -32,6 +45,7 @@ See [Results](#7-results) for the ablations and for what these numbers do and do
 ```
 configs/                 rules fitted on our held-out split, and the per-adapter settings
 docs/TRAINING_DATA.md    format of the training files, and which parts of their pipeline are missing
+docs/images/             figures used in this README
 environment/             exact package snapshots of the three environments
 flare3d/                 preprocessing, feature extraction, post-processing, scoring
 flare3d/train_btb3d_3b/  training, inference, and the two split builders
