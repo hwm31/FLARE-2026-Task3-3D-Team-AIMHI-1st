@@ -1,6 +1,6 @@
-# FLARE 2026 Task 3 (3D CT) — Team AIMHI
+# FLARE 2026 Task 3 (3D Track) — Team AIMHI
 
-**🏆 1st place, FLARE 2026 Task 3 (3D CT), MICCAI 2026 — Outstanding Winner Award**
+**🏆 1st place, FLARE 2026 Task 3 (3D Track), MICCAI 2026 — Outstanding Winner Award**
 
 <p align="center">
   <img src="docs/images/award_certificate.png" width="720" alt="FLARE 2026 Outstanding Winner Award certificate, given to Inhwa Son, Seonghyeon Ahn and Kwang-Hyun Uhm">
